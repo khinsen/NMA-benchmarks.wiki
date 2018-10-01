@@ -1,0 +1,15 @@
+Welcome to the NMA-benchmarks wiki!
+
+== Goal of the benchmarks ==
+
+== Benchmarks ==
+
+== Databases and webservers ==
+
+== Other points ==
+
+* What NMA can give compared to the MD simulations?
+
+* The terminology issue 
+  
+  NMA, ENM, ANM, GNM: something whose meaning is simpler to grasp is needed ?  
