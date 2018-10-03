@@ -8,13 +8,13 @@ Feel free to modify it extensively (I recommand the MediaWiki Edit mode).
 
 == Databases and webservers ==
 
-== Other points ==
-
-* What NMA can give compared to the MD simulations ?
-
 * Standardizing modes and hessian formats
 
   PROMOD mode format: 
+
+== Other points ==
+
+* What NMA can give compared to the MD simulations ?
 
 * The terminology issue
   
