@@ -12,6 +12,10 @@ Feel free to modify it extensively (I recommand the MediaWiki Edit mode).
 
 * What NMA can give compared to the MD simulations ?
 
-* The terminology issue:
+* Standardizing modes and hessian formats
+
+  PROMOD mode format: 
+
+* The terminology issue
   
   NMA, ENM, ANM, GNM: something whose meaning is simpler to grasp is needed ?  
