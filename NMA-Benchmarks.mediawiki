@@ -1,6 +1,6 @@
 Welcome to the NMA-benchmarks wiki ! 
 
-Feel free to modify it extensively (I recommand the MediaWiki Edit mode).
+Feel free to modify it extensively (try the MediaWiki Edit mode).
 
 == Goal of the benchmarks ==
 
@@ -15,7 +15,14 @@ Feel free to modify it extensively (I recommand the MediaWiki Edit mode).
 == Other points ==
 
 * What NMA can give compared to the MD simulations ?
+** Simplicity of use.
+** Straightforward analyses. 
+*** Visualization looks often meaningful. 
+** Qualitative informations on large amplitude conformational changes.
+** Speed 
+*** Large datasets can be analyzed.
+** Results are often similar to those obtained by MD.
+*** NMA fluctuations often compare well with MD fluctuations.
 
-* The terminology issue
-  
-  NMA, ENM, ANM, GNM: something whose meaning is simpler to grasp is needed ?  
+* The '''terminology''' issue. NMA, ENM, ANM, GNM: something whose meaning is simpler to grasp is needed ?  
+** What about ''flexibility analysis'' ? (Konrad)
