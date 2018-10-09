@@ -35,10 +35,9 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 * What NMA can give compared to the MD simulations ?
 ** Simplicity of use.
 ** Straightforward analyses. 
-** Speed of computation.
-** Interactive choice of motion amplitudes!
-** Interactive choice of phases and involvements of different modes.
 *** Visualization looks often meaningful. 
+*** Interactive choice of motion amplitudes!
+*** Interactive choice of phases and involvements of different modes.
 ** Qualitative informations on large amplitude conformational changes.
 ** Speed 
 *** Large datasets can be analyzed.
