@@ -23,14 +23,21 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 == Databases and webservers ==
 
 * Including modes in the PDB
+** PDBj already has it, but the interface can be improved significantly
+** We can try it with RCSB and PDBe
 
 * Standardizing modes and hessian formats
+** Binary or text?
+** Sparse or dense Hessian format?
 
 == Other points ==
 
 * What NMA can give compared to the MD simulations ?
 ** Simplicity of use.
 ** Straightforward analyses. 
+** Speed of computation.
+** Interactive choice of motion amplitudes!
+** Interactive choice of phases and involvements of different modes.
 *** Visualization looks often meaningful. 
 ** Qualitative informations on large amplitude conformational changes.
 ** Speed 
