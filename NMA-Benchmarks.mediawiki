@@ -6,7 +6,7 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 
   To compare different techniques and potential functions for multiple applications
 
-== Benchmarks ==
+== Application-specific Benchmarks ==
 
 * Predictions of (anisotropic) B-factors
 ** A dataset with "good B-factors" would be welcome 
@@ -14,6 +14,12 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 
 * Identification of flexible domains
 
+* Identification of structural transitions in proteins and molecular assemblies in general
+** Protein-protein docking benchmark
+*** The goal will be to see how different NMA methods allow to predict the subspace of motions that lead a protein from the unbound to the bound state. 
+*** Are flexible docking methods meaningful?
+** Cryo-EM specific benchmark. The initial state comes from X-ray, and the final state comes from Cryo-EM.
+** Benchmark with large-scale single-domain motions. Something 'NMA-friendly'.
 == Databases and webservers ==
 
 * Including modes in the PDB
