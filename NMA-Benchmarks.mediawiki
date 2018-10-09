@@ -4,9 +4,19 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 
 == Goal of the benchmarks ==
 
+  To compare different techniques and potential functions for multiple applications
+
 == Benchmarks ==
 
+* Predictions of (anisotropic) B-factors
+** A dataset with "good B-factors" would be welcome 
+*** Is high resolution enough ?  
+
+* Identification of flexible domains
+
 == Databases and webservers ==
+
+* Including modes in the PDB
 
 * Standardizing modes and hessian formats
 
