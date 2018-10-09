@@ -20,8 +20,6 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 
 * Standardizing modes and hessian formats
 
-  PROMOD mode format: 
-
 == Other points ==
 
 * What NMA can give compared to the MD simulations ?
