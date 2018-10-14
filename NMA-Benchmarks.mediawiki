@@ -43,6 +43,7 @@ Feel free to modify it extensively (try the MediaWiki Edit mode).
 *** Large datasets can be analyzed.
 ** Results are often similar to those obtained by MD.
 *** NMA fluctuations often compare well with MD fluctuations.
+*** NMA covariances compare often well with MD
 
 * The '''terminology''' issue. NMA, ENM, ANM, GNM: something whose meaning is simpler to grasp is needed ?  
 ** What about ''flexibility analysis'' ? (Konrad)
