@@ -4,7 +4,7 @@ This page lists available software for NMA calculations on proteins. When adding
 - Link to the software
 - Links to papers describing the software or the methods it implements
 
-# ATMAN
+#### ATMAN
 
 First principle, i.e. analytic, computation of PDB-NMA in internal, dihedral, coordinates.
 
